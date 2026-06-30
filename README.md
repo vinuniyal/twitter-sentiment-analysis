@@ -2,7 +2,10 @@
 
 A complete end-to-end NLP project that classifies tweet sentiment (positive/negative) using classical machine learning, deployed as an interactive Streamlit web app.
 
-[Add a screenshot of your dashboard here once GitHub repo is set up]
+<img width="1917" height="982" alt="Screenshot 2026-06-30 135032" src="https://github.com/user-attachments/assets/57d69346-5886-4650-8f81-6d6593455ba7" />
+<img width="1842" height="973" alt="Screenshot 2026-06-30 135054" src="https://github.com/user-attachments/assets/3a1b6e5b-3e0a-4449-9cf9-c146e74b44f4" />
+
+
 
 ---
 
