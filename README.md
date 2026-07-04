@@ -56,7 +56,7 @@ Beyond accuracy, generated a confusion matrix to understand error patterns:
 The model shows a slightly higher rate of false positives (negative tweets misclassified as positive) than false negatives — suggesting it may under-detect certain forms of negative sentiment, such as subtle criticism or negation.
 
 ### 6. Deployment
-Saved the trained model and vectorizer using `joblib`, and built a lightweight **Streamlit** web app that takes user-entered text, cleans it using the same preprocessing pipeline, and returns a live sentiment prediction.
+Saved the trained model and vectorizer using `joblib`, and built a lightweight **Streamlit** web app that takes user-entered text, cleans it using the same preprocessing pipeline, and returns a live sentiment prediction. The app can also classify up to 20 recent public posts from an optional Xquik tweet search when `XQUIK_API_KEY` is set in the environment.
 
 ---
 
@@ -78,6 +78,7 @@ These are documented as a deliberate part of the analysis rather than hidden —
 - Add a neutral class using a more granular labeled dataset
 - Experiment with context-aware models (e.g., DistilBERT) to better handle negation and sarcasm
 - Add prediction confidence scores to the dashboard
+- Add richer charts for Xquik search batches
 - Expand to multi-language support
 
 ---
@@ -101,6 +102,17 @@ pip install -r requirements.txt
 # Run the dashboard
 streamlit run app.py
 ```
+
+Optional Xquik search:
+
+```bash
+export XQUIK_API_KEY="<your-api-key>"
+streamlit run app.py
+```
+
+The search button makes a live API request and may consume account credits. See
+the [Xquik API documentation](https://docs.xquik.com/api-reference/overview)
+for current authentication, limits, and response details.
 
 ---
 
