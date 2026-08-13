@@ -13,6 +13,10 @@ A complete end-to-end NLP project that classifies tweet sentiment (positive/nega
 
 This project builds a binary sentiment classifier trained on 1.6 million real tweets, and wraps it in a live dashboard where anyone can type text and instantly see the predicted sentiment. The goal was to practice and demonstrate a full data science workflow — from raw, messy real-world data to a deployed, usable product.
 
+The dashboard also supports CSV batch prediction for saved tweet exports. Upload
+a CSV with a `text`, `tweet`, `tweet_text`, `full_text`, `content`, or `body`
+column, then download the annotated file with a `predicted_sentiment` column.
+
 ---
 
 ## Dataset
@@ -78,6 +82,7 @@ These are documented as a deliberate part of the analysis rather than hidden —
 - Add a neutral class using a more granular labeled dataset
 - Experiment with context-aware models (e.g., DistilBERT) to better handle negation and sarcasm
 - Add prediction confidence scores to the dashboard
+- Add aggregate charts for CSV batch uploads
 - Expand to multi-language support
 
 ---
